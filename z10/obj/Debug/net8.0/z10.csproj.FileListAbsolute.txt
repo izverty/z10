@@ -1,0 +1,14 @@
+D:\3 sem\z10\bin\Debug\net8.0\z10.exe
+D:\3 sem\z10\bin\Debug\net8.0\z10.deps.json
+D:\3 sem\z10\bin\Debug\net8.0\z10.runtimeconfig.json
+D:\3 sem\z10\bin\Debug\net8.0\z10.dll
+D:\3 sem\z10\bin\Debug\net8.0\z10.pdb
+D:\3 sem\z10\obj\Debug\net8.0\z10.GeneratedMSBuildEditorConfig.editorconfig
+D:\3 sem\z10\obj\Debug\net8.0\z10.AssemblyInfoInputs.cache
+D:\3 sem\z10\obj\Debug\net8.0\z10.AssemblyInfo.cs
+D:\3 sem\z10\obj\Debug\net8.0\z10.csproj.CoreCompileInputs.cache
+D:\3 sem\z10\obj\Debug\net8.0\z10.dll
+D:\3 sem\z10\obj\Debug\net8.0\refint\z10.dll
+D:\3 sem\z10\obj\Debug\net8.0\z10.pdb
+D:\3 sem\z10\obj\Debug\net8.0\z10.genruntimeconfig.cache
+D:\3 sem\z10\obj\Debug\net8.0\ref\z10.dll
